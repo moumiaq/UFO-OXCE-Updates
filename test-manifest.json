@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "version": "8.7.1.1",
+  "platform": "windows-x64",
+  "package": {
+    "fileName": "OXCE-Windows-x64-v8.7.1.1-test.zip",
+    "url": "https://github.com/moumiaq/UFO-OXCE-Updates/releases/download/test-v8.7.1.1/OXCE-Windows-x64-v8.7.1.1-test.zip",
+    "sha256": "4563CF0D2A96AF0C202B101ECAD9414345BB43E269D61408BC2875A1A00AC919"
+  }
+}
